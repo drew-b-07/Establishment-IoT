@@ -1,0 +1,27 @@
+{
+  "device_name": "EST_DEVICE_0",
+  "device_id"  : "LYA3KYJpqLmOApIu",
+  "est_user_id": "",
+  "country": "",
+  "province": "",
+  "municipality": "",
+  "mac_address": ["14", "33", "5C", "2E", "AF", "AC"],
+  "mqtt": {
+    "broker": "f1b5b539bd3f4ade802600d72948b4f5.s1.eu.hivemq.cloud",
+    "port": 8883,
+    "username": "smokeandfiremqtt",
+    "password": "Smoke&Fire.MQTT.W/HiveMQ12345"
+  },
+  "supabase": {
+    "storage": {
+      "url": "https://mjftoxillyjatgwubonn.storage.supabase.co/storage/v1/s3",
+      "key": "4aa8cbbbb321889df6ca01936cfb8767"
+    },
+    "url": "https://mjftoxillyjatgwubonn.supabase.co",
+    "api_key": "sb_publishable_0mIgpyTEVN6iVCtOhDmq_w_Ge0BpFlR"
+  },
+  "wifi": {
+    "ssid": "",
+    "password": ""
+  }
+}
